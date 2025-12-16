@@ -1,4 +1,4 @@
-const AccesoServices = require("../services/accesoServices");
+const AccesoServices = require("../services/AccesoServices");
 
 const AccesoController = {
   async register(req, res) {
